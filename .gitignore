@@ -1,0 +1,17 @@
+# Veri dosyaları (büyük Kaggle CSV'leri Git'e eklenmez)
+*.csv
+*.parquet
+*.zip
+*.7z
+
+# Python & Notebook ortamları
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Geçici Office/OS dosyaları
+~$*.docx
+.DS_Store
+Thumbs.db
