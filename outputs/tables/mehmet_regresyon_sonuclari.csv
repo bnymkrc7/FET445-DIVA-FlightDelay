@@ -1,0 +1,8 @@
+Model,Oznitelik Alt Kumesi,Egitim MAE,CD MAE (dk),CD RMSE (dk),CD R2,Test MAE (dk),Test RMSE (dk),Test R2,Sure (sn)
+DummyRegressor (Kukla),Tum Oznitelikler (134),22.176,21.864 ± 1.145,38.887 ± 3.247,-0.0066 ± 0.0072,21.148,38.24,-0.0067,1.83
+Ridge (Temel),Agac-Secimi (28),21.678,22.485 ± 3.388,39.671 ± 2.864,-0.0508 ± 0.0581,20.524,41.46,-0.1833,36.72
+DecisionTreeRegressor (Temel),Agac-Secimi (28),19.928,22.711 ± 1.376,43.583 ± 4.118,-0.2720 ± 0.1713,20.029,45.155,-0.4036,35.46
+RandomForestRegressor (Topluluk),Agac-Secimi (28),18.366,21.993 ± 1.135,39.495 ± 3.090,-0.0394 ± 0.0248,20.439,38.719,-0.032,47.26
+HistGradientBoostingRegressor (Topluluk),Agac-Secimi (28),19.811,21.495 ± 1.278,39.039 ± 3.146,-0.0151 ± 0.0216,19.232,38.186,-0.0038,38.2
+LGBMRegressor (Tum),Tum Oznitelikler (134),20.249,21.346 ± 1.276,38.748 ± 3.228,0.0004 ± 0.0186,19.017,38.02,0.0049,3.33
+LGBMRegressor (Agac),Agac-Secimi (28),20.302,21.368 ± 1.244,38.855 ± 3.229,-0.0052 ± 0.0212,19.001,38.056,0.003,36.74
